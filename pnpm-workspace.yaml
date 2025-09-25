@@ -1,0 +1,5 @@
+packages:
+  - "host"
+  - "remote"
+  - "remote2"
+  - "remote3"

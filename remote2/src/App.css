@@ -1,0 +1,276 @@
+.remote2-app {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+  
+  .remote2-header h1 {
+    margin: 0 0 1rem 0;
+    font-size: 2.2rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .remote2-header p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+  }
+  
+  .remote2-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .counter-section {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .counter-section h2 {
+    margin: 0 0 1rem 0;
+    font-size: 1.5rem;
+  }
+  
+  .counter-display {
+    margin: 1rem 0;
+  }
+  
+  .count-number {
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .count-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+  }
+  
+  .count-btn:hover {
+    background: #ff5252;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+  }
+  
+  .features-section {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .features-section h3 {
+    margin: 0 0 1rem 0;
+  }
+  
+  .features-section ul {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .features-section li {
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+  }
+  
+  @media (max-width: 768px) {
+    .remote2-app {
+      padding: 1rem;
+    }
+    
+    .remote2-header h1 {
+      font-size: 1.8rem;
+    }
+    
+    .counter-section, .features-section {
+      padding: 1rem;
+    }
+  }
+
+  .remote2-nav {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1rem 0 2rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    opacity: 0.7;
+  }
+  
+  .nav-link:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  .nav-link.active {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.3);
+    font-weight: bold;
+  }
+  
+  /* Dashboard Styles */
+  .dashboard-content h2 {
+    margin-bottom: 1.5rem;
+  }
+  
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .stat-card h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1rem;
+    opacity: 0.8;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  /* Settings Styles */
+  .settings-content h2 {
+    margin-bottom: 1.5rem;
+  }
+  
+  .settings-form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+    text-align: left;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+  }
+  
+  .form-group select {
+    width: 100%;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+  }
+  
+  .save-btn {
+    background: #4ecdc4;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 1rem;
+  }
+  
+  .save-btn:hover {
+    background: #45b7b8;
+  }
+
+/* Remote 2 Auth Header */
+.remote2-auth-header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+}
+
+.remote2-auth-header .auth-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.remote2-auth-header .auth-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.remote2-auth-header .auth-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.remote2-auth-header .auth-role {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+/* Profile Section in Settings */
+.user-profile-section {
+  background: rgba(102, 126, 234, 0.1);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.user-profile-section h3 {
+  margin: 0 0 1rem 0;
+  color: #667eea;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+}
+
+.profile-info p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.profile-info strong {
+  color: #495057;
+}
